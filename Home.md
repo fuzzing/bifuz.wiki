@@ -1,5 +1,5 @@
 #Broadcast Intent FUZzing Framework's wiki!  
-BIFUZ might be used by anyone in order to test the behavior of any Android Application when interacting with malformed Intent calls.
+BIFUZ might be used by anyone in order to test the behavior of any Android Application when interacting with malformed Intent calls.  
 The project is still under development.
 
 ##BIFUZ's Architecture  
